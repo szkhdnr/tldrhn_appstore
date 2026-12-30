@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TldrHN サポート</title>
+<style>
+:root { color-scheme: light dark; --text: #1d1d1f; --sub: #5f6368; --bg: #ffffff; --line: #d9dbe0; --link: #0066cc; }
+@media (prefers-color-scheme: dark) { :root { --text: #f2f2f4; --sub: #a5a8ae; --bg: #111214; --line: #34363b; --link: #6cb2ff; } }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.8 -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+h1 { font-size: 1.75rem; line-height: 1.4; margin: 0 0 1.5rem; }
+h2 { font-size: 1.25rem; line-height: 1.5; margin: 2.75rem 0 .75rem; }
+h3 { font-size: 1.05rem; margin: 1.75rem 0 .5rem; }
+p, ul { margin: 0 0 1rem; } ul { padding-left: 1.4rem; } li { margin: .25rem 0; }
+a { color: var(--link); } code { font-size: .9em; overflow-wrap: anywhere; }
+nav { margin-bottom: 2rem; color: var(--sub); }
+hr { border: 0; border-top: 1px solid var(--line); margin: 4rem 0; }
+</style>
+</head>
+<body>
+<main>
+
+<h1 id="tldrhn-サポート">TldrHN サポート</h1>
+<p>TldrHNは、Hacker Newsの記事をAIで日本語に翻訳して読めるiOSアプリです。</p>
+<h2 id="お問い合わせ">お問い合わせ</h2>
+<p>不具合の報告、ご質問、ご要望は、<a href="https://github.com/szkhdnr/tldrhn_appstore/issues">GitHubのIssues</a>からお寄せください。投稿にはGitHubアカウントが必要です。Issuesは誰でも閲覧できるため、個人情報やAPIキーは書き込まないでください。</p>
+<p>不具合の場合は、iPhoneの機種、iOSのバージョン、起きたことを書いていただけると助かります。</p>
+<h2 id="よくあるご質問">よくあるご質問</h2>
+<h3 id="記事が翻訳されません">記事が翻訳されません</h3>
+<p>翻訳には、次のいずれかが必要です。</p>
+<ul>
+<li>Apple Intelligenceに対応し、有効になっている端末</li>
+<li>iOSの翻訳機能の、英語と日本語の言語データ</li>
+<li>外部LLMの設定</li>
+</ul>
+<p>Apple Intelligenceを有効にした直後は、モデルの準備が終わるまで使えないことがあります。しばらく待ってから、アプリを開き直してください。</p>
+<h3 id="関連度が表示されません">関連度が表示されません</h3>
+<p>設定画面で、興味タグを1つ以上登録してください。関連度の判定には、Apple Intelligenceを利用できる端末か、外部LLMの設定が必要です。</p>
+<h3 id="外部llmはどう設定しますか">外部LLMはどう設定しますか</h3>
+<p>設定画面の「外部LLMを使う」をオンにし、ご利用のサービスのベースURL、APIキー、モデル名を入力します。「接続をテスト」で確認できます。OpenAI互換APIのサービスに対応しています。利用料金はサービスによって異なります。</p>
+<h3 id="外部llmを有効にすると何が送信されますか">外部LLMを有効にすると何が送信されますか</h3>
+<p>記事のタイトルと要約(冒頭300文字まで)、興味タグ、AIへの指示文が、設定したサービスに送信されます。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+<h3 id="残高不足や通信エラーと表示されました">残高不足や通信エラーと表示されました</h3>
+<p>ご利用の外部LLMサービスの残高、利用枠、APIキーをご確認ください。その間は、利用できる場合はオンデバイスAIで処理します。</p>
+<h2 id="プライバシー">プライバシー</h2>
+<p><a href="privacy.html">プライバシーポリシー</a></p>
+<h2 id="english">English</h2>
+<p>TldrHN is an unofficial iOS reader that translates Hacker News articles into Japanese. For questions or bug reports, please open an issue on <a href="https://github.com/szkhdnr/tldrhn_appstore/issues">GitHub Issues</a>. Issues are public, so please do not include personal information or API keys. See also the <a href="privacy.html#en">Privacy Policy</a>.</p>
+<p>本アプリは非公式のアプリであり、Hacker NewsおよびY Combinatorとは関係ありません。</p>
+</main>
+</body>
+</html>

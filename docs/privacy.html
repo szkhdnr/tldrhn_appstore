@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TldrHN プライバシーポリシー</title>
+<style>
+:root { color-scheme: light dark; --text: #1d1d1f; --sub: #5f6368; --bg: #ffffff; --line: #d9dbe0; --link: #0066cc; }
+@media (prefers-color-scheme: dark) { :root { --text: #f2f2f4; --sub: #a5a8ae; --bg: #111214; --line: #34363b; --link: #6cb2ff; } }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.8 -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+h1 { font-size: 1.75rem; line-height: 1.4; margin: 0 0 1.5rem; }
+h2 { font-size: 1.25rem; line-height: 1.5; margin: 2.75rem 0 .75rem; }
+h3 { font-size: 1.05rem; margin: 1.75rem 0 .5rem; }
+p, ul { margin: 0 0 1rem; } ul { padding-left: 1.4rem; } li { margin: .25rem 0; }
+a { color: var(--link); } code { font-size: .9em; overflow-wrap: anywhere; }
+nav { margin-bottom: 2rem; color: var(--sub); }
+hr { border: 0; border-top: 1px solid var(--line); margin: 4rem 0; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#ja">日本語</a> / <a href="#en" lang="en">English</a> / <a href="./">サポート</a></nav>
+<section id="ja">
+<h1 id="tldrhn-プライバシーポリシー">TldrHN プライバシーポリシー</h1>
+<p>最終更新日: 2026年12月30日</p>
+<p>Hidenori Suzuki(以下「開発者」)は、iOSアプリ「TldrHN」(以下「本アプリ」)における利用者の情報の取り扱いを、以下のとおり定めます。</p>
+<h2 id="1-開発者が収集する情報">1. 開発者が収集する情報</h2>
+<p><strong>開発者は、本アプリを通じて利用者の情報を収集しません。</strong></p>
+<p>本アプリにアカウント登録やサインインの機能はありません。広告、利用状況の解析、クラッシュレポートなどの第三者のツールは組み込んでおらず、利用者を追跡することもありません。</p>
+<h2 id="2-記事の翻訳と関連度の判定">2. 記事の翻訳と関連度の判定</h2>
+<h3 id="標準の設定">標準の設定</h3>
+<p>記事の翻訳と、興味タグに基づく関連度の判定は、Appleが提供するオンデバイスの機能(Foundation Models、Translationフレームワーク)によって<strong>端末内で</strong>行われます。記事の内容や興味タグが、開発者や外部のAIサービスに送信されることはありません。</p>
+<p>Translationフレームワークの言語データは、必要に応じてiOSがAppleからダウンロードします。</p>
+<h3 id="外部llmを有効にした場合">外部LLMを有効にした場合</h3>
+<p>利用者は、自分で選んだOpenAI互換APIのサービス(以下「外部LLMサービス」)を、翻訳と関連度の判定に使うことができます。この機能は<strong>最初は無効</strong>で、送信される内容を確認する画面で利用者が同意した場合だけ有効になります。</p>
+<p>有効な間、次の情報が、利用者が設定した外部LLMサービスに端末から直接送信されます。</p>
+<ul>
+<li>記事のタイトルと要約(冒頭300文字まで)</li>
+<li>興味タグ</li>
+<li>AIへの指示文(利用者が編集した場合は、その内容)</li>
+<li>利用者が入力したAPIキー(サービスの認証のため)と、モデル名</li>
+</ul>
+<p>記事のURL、ブックマーク、既読状態は送信されません。通信の性質上、IPアドレスなどの接続情報は外部LLMサービスに届きます。</p>
+<p>開発者がこれらの情報を受け取ることはありません。送信された情報の保存、利用、学習への使用の有無などは、利用者と外部LLMサービスとの間の規約およびプライバシーポリシーに従います。利用する前に、そのサービスの規約をご確認ください。</p>
+<p>外部LLMは、設定画面の「外部LLMを使う」をオフにすると、いつでも停止できます。停止後は、新たに情報が送信されることはありません。すでに送信された情報の削除については、外部LLMサービスにお問い合わせください。</p>
+<h2 id="3-端末内に保存される情報">3. 端末内に保存される情報</h2>
+<p>次の情報は端末内に保存されます。開発者がアクセスすることはできません。</p>
+<ul>
+<li>取得した記事(翻訳結果、関連度を含む)、ブックマーク、既読状態</li>
+<li>興味タグ</li>
+<li>アプリの設定(並び順、使用するAI、記事の自動削除期間、AIへの指示文、外部LLMサービスのベースURLとモデル名など)</li>
+<li>外部LLMサービスのAPIキー(iOSのキーチェーンに保存され、ほかの端末には同期されません)</li>
+</ul>
+<p>キーチェーンを除く情報は、本アプリを削除すると端末から削除されます。APIキーは、本アプリを削除したあともiOSのキーチェーンに残る場合があります。APIキーを削除するには、本アプリを削除する前に、設定画面のAPIキーの欄を空にしてください。端末のバックアップを利用している場合、キーチェーンを除く情報がバックアップに含まれることがあります。</p>
+<h2 id="4-記事の取得">4. 記事の取得</h2>
+<p>本アプリは、Hacker News公式API(<code>hacker-news.firebaseio.com</code>)から公開されている記事の情報を取得します。このとき、利用者を識別する情報は送信しません。通信の性質上、IPアドレスなどの接続情報は通信先のサーバーに届き、その取り扱いは通信先のプライバシーポリシーに従います。</p>
+<h2 id="5-記事ページの表示">5. 記事ページの表示</h2>
+<p>記事のリンク先やHacker Newsのコメントページは、本アプリ内のWeb表示(WebKitおよびSafari View Controller)で開きます。このとき、端末から閲覧先のWebサイトへ直接通信が行われ、閲覧先がIPアドレスや端末・ブラウザの情報を取得したり、Cookieを保存したりする場合があります。これらの取り扱いは、各Webサイトのプライバシーポリシーに従います。開発者がこれらの情報を受け取ることはありません。</p>
+<h2 id="6-第三者への提供">6. 第三者への提供</h2>
+<p>開発者は利用者の情報を収集しないため、第三者に提供することもありません。第2項の外部LLMサービスへの送信は、利用者の設定と同意に基づき、端末から直接行われます。</p>
+<h2 id="7-お子様のプライバシー">7. お子様のプライバシー</h2>
+<p>開発者は、13歳未満のお子様を含め、いかなる利用者からも意図的に情報を収集しません。なお、記事のリンク先には、お子様に適さない内容が含まれる場合があります。</p>
+<h2 id="8-変更">8. 変更</h2>
+<p>本ポリシーは、法令や本アプリの機能の変更に伴い、変更されることがあります。変更した場合は、このページの内容と最終更新日を更新します。</p>
+<h2 id="9-お問い合わせ">9. お問い合わせ</h2>
+<p>本ポリシーに関するご質問は、<a href="https://github.com/szkhdnr/tldrhn_appstore/issues">GitHubのIssues</a>からお寄せください。Issuesは誰でも閲覧できるため、個人情報やAPIキーは書き込まないでください。</p>
+<p>本アプリは非公式のアプリであり、Hacker NewsおよびY Combinatorとは関係ありません。</p>
+</section>
+<hr />
+<section id="en" lang="en">
+<h1 id="en-tldrhn-privacy-policy">TldrHN Privacy Policy</h1>
+<p>Last updated: December 30, 2026</p>
+<p>This policy explains how the iOS app "TldrHN" (the "App"), developed by Hidenori Suzuki (the "Developer"), handles your information.</p>
+<h2 id="en-1-information-the-developer-collects">1. Information the Developer collects</h2>
+<p><strong>The Developer does not collect any information about you through the App.</strong></p>
+<p>The App has no accounts or sign-in. It contains no advertising, analytics, crash-reporting, or other third-party tools, and it does not track you.</p>
+<h2 id="en-2-translation-and-relevance-scoring">2. Translation and relevance scoring</h2>
+<h3 id="en-by-default">By default</h3>
+<p>Articles are translated, and scored for relevance to your interest tags, <strong>on your device</strong> using features provided by Apple (Foundation Models and the Translation framework). Article content and interest tags are not sent to the Developer or to any external AI service.</p>
+<p>When needed, iOS downloads language data for the Translation framework from Apple.</p>
+<h3 id="en-if-you-enable-an-external-llm">If you enable an external LLM</h3>
+<p>You can choose to use an OpenAI-compatible API service of your own choice (the "External LLM Service") for translation and relevance scoring. This feature is <strong>off by default</strong> and is only enabled after you agree on a screen that explains what will be sent.</p>
+<p>While it is enabled, your device sends the following directly to the External LLM Service you configured:</p>
+<ul>
+<li>Article titles and summaries (up to the first 300 characters)</li>
+<li>Your interest tags</li>
+<li>The instructions given to the AI, including any changes you made to them</li>
+<li>The API key you entered (to authenticate with the service) and the model name</li>
+</ul>
+<p>Article URLs, bookmarks, and read status are not sent. As with any internet request, the service receives connection information such as your IP address.</p>
+<p>The Developer does not receive any of this information. How the External LLM Service stores or uses it, including for training, is governed by your agreement with that service and its privacy policy. Please review them before enabling this feature.</p>
+<p>You can stop using the external LLM at any time by turning off "外部LLMを使う" (Use external LLM) in Settings; nothing further is sent after that. For deletion of information already sent, please contact the External LLM Service.</p>
+<h2 id="en-3-information-stored-on-your-device">3. Information stored on your device</h2>
+<p>The following is stored on your device and cannot be accessed by the Developer:</p>
+<ul>
+<li>Downloaded articles (including translations and relevance scores), bookmarks, and read status</li>
+<li>Interest tags</li>
+<li>App settings (such as sort order, the AI to use, how long articles are kept, AI instructions, and the base URL and model name of the External LLM Service)</li>
+<li>The API key for the External LLM Service (stored in the iOS Keychain and not synced to other devices)</li>
+</ul>
+<p>Everything except the Keychain item is removed when you delete the App. The API key may remain in the iOS Keychain after the App is deleted; to remove it, clear the API key field in Settings before deleting the App. If you back up your device, the backup may include this information, except for the Keychain item.</p>
+<h2 id="en-4-fetching-articles">4. Fetching articles</h2>
+<p>The App fetches public article data from the official Hacker News API (<code>hacker-news.firebaseio.com</code>). It does not send information that identifies you. As with any internet request, the server receives connection information such as your IP address, which is handled under that service's privacy policy.</p>
+<h2 id="en-5-viewing-article-pages">5. Viewing article pages</h2>
+<p>Linked articles and Hacker News comment pages open in web views inside the App (WebKit and Safari View Controller). Your device connects directly to those websites, which may collect information such as your IP address and device or browser details, and may set cookies, under their own privacy policies. The Developer does not receive this information.</p>
+<h2 id="en-6-sharing-with-third-parties">6. Sharing with third parties</h2>
+<p>Because the Developer does not collect your information, the Developer does not share it. Information sent to an External LLM Service as described in Section 2 is sent directly from your device, based on your settings and consent.</p>
+<h2 id="en-7-childrens-privacy">7. Children's privacy</h2>
+<p>The Developer does not knowingly collect information from anyone, including children under 13. Linked websites may contain content that is not suitable for children.</p>
+<h2 id="en-8-changes">8. Changes</h2>
+<p>This policy may change when laws or App features change. Changes will be posted on this page with a new "Last updated" date.</p>
+<h2 id="en-9-contact">9. Contact</h2>
+<p>For questions about this policy, please open an issue on <a href="https://github.com/szkhdnr/tldrhn_appstore/issues">GitHub Issues</a>. Issues are publicly visible, so please do not include personal information or API keys.</p>
+<p>The App is unofficial and is not affiliated with Hacker News or Y Combinator.</p>
+</section>
+</main>
+</body>
+</html>
